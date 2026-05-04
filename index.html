@@ -3,53 +3,132 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lilesh Patil | Creative Technologist</title>
+    <meta name="description" content="Lilesh Pravin Patil portfolio - Creative Technologist building autonomous systems, AI workflows, and cinematic interfaces.">
+    <title>Lilesh Pravin Patil | Creative Technologist</title>
     <link rel="stylesheet" href="style.css">
-    <!-- Google Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
 </head>
 <body>
 
     <div class="blob"></div>
+    <div class="blob blob-alt"></div>
 
     <nav>
         <div class="logo">LP<span>.studio</span></div>
         <div class="nav-links">
+            <a href="#hero">Home</a>
             <a href="#projects">Work</a>
+            <a href="#visual-lab">Visual Lab</a>
             <a href="#about">About</a>
-            <a href="mailto:your-email@gmail.com" class="btn">Contact</a>
+            <a href="#contact" class="btn">Contact</a>
         </div>
     </nav>
 
-    <header>
+    <header id="hero">
         <div class="hero">
             <p class="badge">Industry Ready // 2030</p>
             <h1>Engineering <span class="gradient-text">Logic</span>,<br>Designing <span class="gradient-text">Motion</span>.</h1>
-            <p class="subtitle">Python Full-Stack Developer & Motion Designer specializing in AI Orchestration.</p>
+            <p class="subtitle">Python Full-Stack Developer and Motion Designer specializing in AI orchestration, low-level optimization, and cinematic interfaces.</p>
             <div class="hero-btns">
                 <a href="#projects" class="btn-primary">View Systems</a>
-                <a href="#" class="btn-secondary">Watch Showreel</a>
+                <a href="#contact" class="btn-secondary">Hire / Resume</a>
+            </div>
+            <br>
+            <div class="hero-meta">
+                <a href="mailto:lilizzh.studio@gmail.com">lilizzh.studio@gmail.com</a>
+                <a href="tel:+917020082894">+91 7020082894</a>
             </div>
         </div>
     </header>
 
+    <section id="command-center">
+        <h2 class="section-title">Command Center</h2>
+        <p class="section-subtitle">Use quick commands: <code>projects</code>, <code>visual</code>, <code>about</code>, <code>contact</code>.</p>
+        <div class="command-wrap">
+            <input id="commandInput" type="text" placeholder="Type command and press Enter...">
+            <button id="runCommandBtn">Run</button>
+        </div>
+        <p id="commandStatus" class="status-text"></p>
+    </section>
+
     <section id="projects">
         <h2 class="section-title">Active Deployments</h2>
+        <p class="section-subtitle">Problem -> AI Solution -> Impact</p>
         <div class="grid">
             <div class="card">
                 <div class="card-tag">AI Agent</div>
                 <h3>Jarvis Orchestrator</h3>
-                <p>Gemini-powered autonomous system for system-level automation.</p>
-                <div class="tech-stack">Python • Gemini API</div>
+                <p><strong>Problem:</strong> Traditional assistants only respond in chat and cannot execute real tasks.</p>
+                <p><strong>AI Solution:</strong> Function-calling workflow that orchestrates command execution safely.</p>
+                <p><strong>Impact:</strong> Faster developer workflows with transparent automation logs.</p>
+                <div class="tech-stack">Python • Gemini API • Function Calling</div>
             </div>
             <div class="card">
                 <div class="card-tag">Networking</div>
                 <h3>Nano Transfer</h3>
-                <p>Cross-platform high-speed file synchronization protocol.</p>
-                <div class="tech-stack">Python • Sockets</div>
+                <p><strong>Problem:</strong> Packet loss and unstable handshakes break large cross-OS transfers.</p>
+                <p><strong>AI Solution:</strong> Adaptive retries, checksums, and robust protocol fallback logic.</p>
+                <p><strong>Impact:</strong> Reliable high-speed transfer on real-world unstable networks.</p>
+                <div class="tech-stack">Python • Sockets • Protocol Engineering</div>
+            </div>
+            <div class="card">
+                <div class="card-tag">Predictive UX</div>
+                <h3>E-Commerce Intelligence</h3>
+                <p><strong>Problem:</strong> Static product journeys reduce engagement and conversion.</p>
+                <p><strong>AI Solution:</strong> Lightweight recommendation models with intent-aware checkout flow.</p>
+                <p><strong>Impact:</strong> Better discovery, higher conversion quality, and smoother purchase path.</p>
+                <div class="tech-stack">Python • JavaScript • ML UX</div>
             </div>
         </div>
     </section>
+
+    <section id="visual-lab">
+        <h2 class="section-title">Visual Lab</h2>
+        <p class="section-subtitle">Technical explainers with motion-first communication.</p>
+        <div class="grid">
+            <div class="card clip-card"><h3>DSA in 15 Seconds</h3><p>Sliding Window explained with cinematic transitions.</p></div>
+            <div class="card clip-card"><h3>Agent Architecture</h3><p>Prompt -> Function -> Verification visual breakdown.</p></div>
+            <div class="card clip-card"><h3>System Design Storyboard</h3><p>Event-driven e-commerce flow for stakeholder demos.</p></div>
+        </div>
+    </section>
+
+    <section id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-card">
+            <p>I am <strong>Lilesh Pravin Patil</strong>, a Creative Technologist building products at the intersection of software logic, AI intelligence, and cinematic design.</p>
+            <p>I focus on Python systems, full-stack execution, AI-enabled automation, and motion-led communication for technical products.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2 class="section-title">Get Resume / Hire Me</h2>
+        <p class="section-subtitle">Send your details and project requirement.</p>
+        <form id="contactForm" class="contact-form">
+            <div class="row">
+                <input name="fullName" type="text" placeholder="Full Name" required>
+                <input name="email" type="email" placeholder="Email" required>
+            </div>
+            <div class="row">
+                <input name="phone" type="text" placeholder="Phone Number" required>
+                <input name="company" type="text" placeholder="Company / Organization">
+            </div>
+            <div class="row">
+                <select name="requestType" required>
+                    <option value="">Select request type</option>
+                    <option value="resume">Request Resume</option>
+                    <option value="hire">Hire Inquiry</option>
+                    <option value="project">Project Collaboration</option>
+                </select>
+            </div>
+            <textarea name="message" rows="5" placeholder="Tell me about role, timeline, and requirements..." required></textarea>
+            <button type="submit" class="btn-primary">Send Request</button>
+            <p id="formStatus" class="status-text"></p>
+        </form>
+    </section>
+
+    <footer>
+        <p>Built by Lilesh Pravin Patil · Creative Technologist</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
